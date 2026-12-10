@@ -69,7 +69,7 @@ print("predicted marks :",round(prediction[0],2))
 
 y_predict = model.predict(x_test)
 
-mae = mean_squared_error(y_test,y_predict)
+mae = mean_absolute_error(y_test,y_predict)
 mse = mean_squared_error(y_test,y_predict)
 rmse = root_mean_squared_error(y_test,y_predict)
 r2 = r2_score(y_test,y_predict)
